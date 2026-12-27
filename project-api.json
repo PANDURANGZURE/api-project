@@ -1,5 +1,35 @@
 [
   {
+  "title": "Zure UI",
+  "date": "2026",
+  "description": "Zure UI is a modern and reusable React component library designed to simplify frontend development. It provides developers with customizable UI components, clean styling, and flexible variants to build beautiful and consistent user interfaces faster. Built with React and CSS Modules, Zure UI focuses on simplicity, reusability, and developer experience.",
+  "tags": [
+    "React JS",
+    "JavaScript",
+    "CSS Modules",
+    "Nextra",
+    "Framer Motion",
+    "Tailwind CSS"
+  ],
+  "tech": [
+    "React JS",
+    "JavaScript",
+    "CSS Modules",
+    "Nextra",
+    "Framer Motion",
+    "Tailwind CSS"
+  ],
+  "image": "https://zure-ui.vercel.app/",
+  "link": "https://zure-ui.vercel.app/",
+  "github": "https://github.com/PANDURANGZURE/Component-css",
+  "images": [
+    "https://github.com/PANDURANGZURE/project-img/blob/main/assets/project/z1.png?raw=true",
+    "https://github.com/PANDURANGZURE/project-img/blob/main/assets/project/z2.png?raw=true",
+    "https://github.com/PANDURANGZURE/project-img/blob/main/assets/project/z3.png?raw=true",
+    "https://github.com/PANDURANGZURE/project-img/blob/main/assets/project/z4.png?raw=true",    
+  ]
+},
+  {
     "title":"CodePaglu",
     "date": "2025",
     "description": "CodePaglu is a Python Interpreter that allows users to write and run Python code instantly in the browser—no setup or installation needed! Whether you're learning Python, testing a quick snippet, or just exploring, CODEPAGLU makes coding simple and accessible from any device.",
